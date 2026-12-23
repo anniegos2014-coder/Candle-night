@@ -56,3 +56,9 @@ Created with creativity, curiosity, and a passion for game development.
 Thank you for checking out Candle Night!
 
 Enter the darkness. Discover the mystery. 🕯️
+Copyright © 2026 Candle Night.
+All rights reserved.
+
+Created by the original developer.
+Unauthorized copying, redistribution, or
+republication is not permitted.
