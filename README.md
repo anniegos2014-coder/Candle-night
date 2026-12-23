@@ -1,32 +1,58 @@
-# Candle Night Android project
 
-This project includes the uploaded `Candle Night.html` as the game and a separate simple APK download page.
+🕯️ Candle Night
 
-## Build the Android game APK
+A mysterious first-person horror adventure.
 
-You need a computer with Node.js (LTS), Android Studio, and an Android SDK.
+Welcome to Candle Night! Explore a dark and mysterious environment, experience an atmospheric adventure, and see what awaits you in the darkness.
 
-1. Extract this folder.
-2. Open a terminal in this folder.
-3. Run `npm install`.
-4. Run `npx cap add android`.
-5. Run `npx cap sync android`.
-6. Run `npx cap open android`.
-7. In Android Studio, wait for Gradle sync, then use **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-8. Android Studio will show the generated APK location.
+🎮 About the Game
 
-The game currently loads Three.js from a CDN, so the first launch needs internet access. For a fully offline build, Three.js must be bundled locally.
+Candle Night is a 3D first-person horror game designed for mobile and desktop browsers. It features immersive environments, interactive gameplay, and touch-friendly controls.
 
-## APK download manager page
+✨ Features
 
-Open `download-manager/index.html` in a browser or host the `download-manager` folder on a website.
+- 🎮 First-person 3D gameplay
+- 📱 Mobile-friendly touch controls
+- 💻 Keyboard controls for desktop
+- 🕯️ Atmospheric horror experience
+- 💾 Progress saving using local storage
+- 📦 Android APK version
 
-The page expects the finished APK at:
+📱 Android Installation
 
-`download-manager/downloads/Candle-Night.apk`
+1. Download the Candle Night APK.
+2. Open the downloaded APK.
+3. Follow Android's installation instructions.
+4. Launch Candle Night and start playing!
 
-Create the `downloads` folder and put the built APK there before sharing the page. The page cannot manufacture or host an APK by itself; the APK must first be built with Android Studio. Android requires the user to approve APK installation.
+🛠️ Technology
 
-## Important
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
+- Capacitor
+- Android
 
-This is the Android project source, not a precompiled or signed APK. The APK signing key and final build should be controlled by the app publisher.
+🌐 Compatibility
+
+- Android devices
+- Desktop browsers
+- Mobile browsers
+
+An internet connection is required to load the Three.js library used by the game.
+
+📌 Project Information
+
+- Project: Candle Night
+- Version: 1.0 Demo
+- Platform: Android, Mobile Web, Desktop Web
+- Status: Initial Android build completed
+
+❤️ Credits
+
+Created with creativity, curiosity, and a passion for game development.
+
+Thank you for checking out Candle Night!
+
+Enter the darkness. Discover the mystery. 🕯️
