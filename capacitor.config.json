@@ -1,0 +1,6 @@
+{
+  "appId": "com.candlenight.game",
+  "appName": "Candle Night",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
