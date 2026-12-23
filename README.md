@@ -25,7 +25,8 @@ Candle Night is a 3D first-person horror game designed for mobile and desktop br
 3. Follow Android's installation instructions.
 4. Launch Candle Night and start playing!
 
-!NOTICE
+NOTICE
+
 Some modes in the game is unavailable and others may not work.
 
 🛠️ Technology
